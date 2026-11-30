@@ -1,0 +1,16 @@
+employee_id,skill,level
+EMP001,Python,4
+EMP001,SQL,3
+EMP001,React,3
+EMP002,Python,3
+EMP002,Machine Learning,4
+EMP002,SQL,4
+EMP003,AWS,5
+EMP003,Python,2
+EMP003,SQL,3
+EMP004,React,4
+EMP004,JavaScript,4
+EMP004,Python,2
+EMP005,Machine Learning,3
+EMP005,Python,4
+EMP005,AWS,2
