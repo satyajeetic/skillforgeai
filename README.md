@@ -1,9 +1,16 @@
-# SKILLFORGE AI
+# 🚀 SKILLFORGE AI
 
-**From workforce skills to future-ready teams.**
+### From Workforce Skills to Future Ready Teams
 
-SKILLFORGE AI is a workforce-planning prototype that compares employee skill profiles with project requirements, highlights proficiency gaps, estimates project skill coverage, and suggests focused learning actions.
+**Turning workforce intelligence into smarter project decisions.**
 
+SKILLFORGE AI is an intelligent workforce planning prototype that helps organizations understand employee capabilities, identify skill gaps, evaluate project readiness, and recommend focused learning opportunities.
+
+<p align="center">
+  <strong>🎯 Skill Intelligence | 📊 Project Readiness | 🧠 Learning Recommendations | 👥 Team Insights</strong>
+</p>
+
+---
 ## Problem
 
 Employee skills are often scattered across spreadsheets, resumes, training records, and project histories. Project requirements also change over time. This makes it difficult for project managers and learning teams to see capability gaps early and plan development activities.
