@@ -4,139 +4,253 @@
 
 **Turning workforce intelligence into smarter project decisions.**
 
-SKILLFORGE AI is an intelligent workforce planning prototype that helps organizations understand employee capabilities, identify skill gaps, evaluate project readiness, and recommend focused learning opportunities.
+SKILLFORGE AI is an intelligent workforce planning prototype designed to help organizations understand employee capabilities, identify skill gaps, evaluate project readiness and recommend focused learning opportunities.
 
 <p align="center">
-  <strong>🎯 Skill Intelligence | 📊 Project Readiness | 🧠 Learning Recommendations | 👥 Team Insights</strong>
+  🎯 Skill Intelligence | 📊 Project Readiness | 🧠 Learning Recommendations | 👥 Team Insights
 </p>
 
 ---
-## Problem
 
-Employee skills are often scattered across spreadsheets, resumes, training records, and project histories. Project requirements also change over time. This makes it difficult for project managers and learning teams to see capability gaps early and plan development activities.
+## 🌟 Project Overview
 
-## Proposed solution
+Organizations often struggle to identify whether their employees possess the skills required for upcoming projects.
 
-SKILLFORGE AI brings the workflow into one place:
+SKILLFORGE AI aims to solve this challenge by bringing employee skill profiles and project skill requirements into one unified platform.
+
+The system compares existing employee proficiency with required project proficiency, identifies capability gaps and provides learning recommendations.
+
+## ❗ Problem Statement
+
+Employee skills are often scattered across spreadsheets, resumes, training records and project histories.
+
+Project requirements also change over time.
+
+This makes it difficult for project managers and learning teams to:
+
+• Identify missing competencies.
+
+• Evaluate workforce readiness.
+
+• Allocate employees effectively.
+
+• Plan employee development.
+
+## 💡 Our Solution
+
+SKILLFORGE AI provides a centralized workforce intelligence workflow.
 
 1. Load employee skill profiles.
 2. Define project skill requirements.
-3. Compare current proficiency with required proficiency.
-4. Review skill gaps and a transparent readiness indicator.
-5. Explore team skill coverage.
-6. Review suggested learning actions.
+3. Compare existing and required proficiency.
+4. Identify employee skill gaps.
+5. Evaluate project skill coverage.
+6. Generate focused learning recommendations.
 
-## Current prototype scope
+## ✨ Key Features
 
-This repository contains a **starter MVP** with:
-- A Streamlit dashboard.
-- Sample fictional employee and project datasets.
-- Skill-gap and readiness calculations.
-- A simple team-coverage view.
-- Rule-based learning suggestions.
+### 🎯 Skill Gap Analysis
+Identifies differences between existing employee proficiency and required project skills.
 
-The current starter version does **not** claim validated prediction of employee performance, live HR-system integration, or a completed Gemini integration. Those are potential extensions.
+### 📊 Project Readiness
+Provides an overview of how available employee skills align with project requirements.
 
-## Technology stack
+### 🧠 Learning Recommendations
+Suggests learning opportunities based on identified skill gaps.
 
-- Python
-- Streamlit
-- Pandas
-- Plotly
+### 👥 Team Capability Insights
+Helps understand employee capabilities and available skill coverage.
 
-## Project structure
+### 📁 Structured Data Management
+Uses organized employee profiles, employee skills and project requirement datasets.
+
+### 📈 Workforce Planning
+Supports informed workforce development and project resource planning.
+
+---
+
+## ⚙️ Project Workflow
 
 ```text
-skillforge-ai/
+       EMPLOYEE PROFILES
+              |
+              ▼
+      SKILL DATA ANALYSIS
+              |
+              ▼
+       SKILL GAP MAPPING
+              |
+              ▼
+      PROJECT READINESS
+              |
+              ▼
+    LEARNING RECOMMENDATIONS
+              |
+              ▼
+       TEAM INSIGHTS
+```
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+SKILLFORGE AI
+│
 ├── app.py
-├── requirements.txt
-├── .gitignore
-├── .env.example
-├── README.md
-├── data/
+│
+├── data
 │   ├── employees.csv
 │   ├── employee_skills.csv
 │   └── project_requirements.csv
-└── modules/
-    ├── __init__.py
-    ├── skill_gap.py
-    └── recommendations.py
+│
+├── modules
+│   ├── __init__.py
+│   ├── skill_gap.py
+│   └── recommendations.py
+│
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env.example
 ```
 
-## Run locally
+---
 
-### 1. Clone the repository
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Streamlit | Interactive application interface |
+| Pandas | Data processing and analysis |
+| Plotly | Data visualization |
+| CSV | Sample dataset storage |
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the prototype locally.
+
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/skillforge-ai.git
-cd skillforge-ai
+git clone https://github.com/satyajeetic/skillforgeai.git
 ```
 
-### 2. Create and activate a virtual environment
+```bash
+cd skillforgeai
+```
 
-Windows:
+### 2. Create a Virtual Environment
+
+**Windows**
 
 ```bash
 python -m venv .venv
+```
+
+Activate it:
+
+```bash
 .venv\Scripts\activate
 ```
 
-macOS / Linux:
+**macOS / Linux**
 
 ```bash
 python3 -m venv .venv
+```
+
+```bash
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Start the application
+### 4. Launch the Application
 
 ```bash
 streamlit run app.py
 ```
 
-The app will open in your browser, usually at `http://localhost:8501`.
+The application should open in your browser.
 
-## Data format
+---
 
-- `employees.csv`: employee ID, name, department, and experience.
-- `employee_skills.csv`: employee ID, skill, and proficiency level from 1 to 5.
-- `project_requirements.csv`: project name, required skill, and required proficiency level from 1 to 5.
+## 📂 Dataset Structure
 
-Use fictional or properly consented data. Do not commit confidential employee information, API keys, passwords, or private company records.
+The prototype uses three sample CSV datasets.
 
-## Team SKILLFORGE AI
+| Dataset | Description |
+|---|---|
+| employees.csv | Employee ID, name, department and experience |
+| employee_skills.csv | Employee skills and proficiency levels |
+| project_requirements.csv | Project skill requirements and proficiency levels |
 
-| Member | Registration number | Department / year | Responsibility |
-|---|---|---|---|
-| Satyajeet Nayak | 2401020821 | CSE (AIML), 3rd Year | Team Lead |
-| Kashish Pradhan | 2401020096 | CSE, 3rd Year | Frontend / UX |
-| Susovon Patra | 2401020503 | CSE (AIDS), 3rd Year | Backend / Integration |
-| Nihar Ranjan Dora | 2401020424 | CSE (AIDS), 3rd Year | AI / Prompt Engineering |
-| Prajakta Sahoo | 2401020860 | CSE, 3rd Year | Testing / Presentation |
+Proficiency levels are represented on a scale of 1 to 5.
 
-**Team Lead contact:** Satyajeet.nayak.2006@gmail.com
+**Note:** The included datasets are illustrative sample data, not real employee records.
 
-## Responsible use
+---
 
-SKILLFORGE AI is intended as decision support for workforce development and project planning. Skill scores may be incomplete or self-reported. Recommendations should be reviewed by people, and the system should not make automated hiring, promotion, or termination decisions.
+## 👨‍💻 Team SKILLFORGE AI
 
-## Roadmap
+| Team Member | Registration Number | Responsibility |
+|---|---|---|
+| Satyajeet Nayak | 2401020821 | Team Lead |
+| Kashish Pradhan | 2401020096 | Frontend and UX |
+| Susovon Patra | 2401020503 | Backend and Integration |
+| Nihar Ranjan Dora | 2401020424 | AI and Prompt Engineering |
+| Prajakta Sahoo | 2401020860 | Testing and Presentation |
 
-- [ ] Employee and project data upload
-- [ ] Skill-gap analysis
-- [ ] Project readiness dashboard
-- [ ] Team composition optimization
-- [ ] AI-assisted learning recommendations
-- [ ] Exportable reports
-- [ ] Authentication and role-based access
-- [ ] Evaluation using validated test data
+**Team Lead Contact:**  
+Satyajeet.nayak.2006@gmail.com
 
-## Project status
+---
 
-Hackathon prototype / starter MVP. Update this section as features are implemented and tested.
+## 🔮 Future Roadmap
+
+Our planned improvements include:
+
+- Employee and project data uploads.
+- Advanced skill gap analytics.
+- Improved project readiness dashboards.
+- AI assisted learning recommendations.
+- Intelligent team composition.
+- Exportable workforce reports.
+- Authentication and role based access.
+- Evaluation using validated datasets.
+
+These are planned enhancements and are not claimed as completed features.
+
+---
+
+## 🔐 Responsible Use
+
+SKILLFORGE AI is intended as a decision support tool for workforce development and project planning.
+
+Skill scores may be incomplete or self reported. Recommendations should be reviewed by people, and the system should not make automated hiring, promotion or termination decisions.
+
+---
+
+## 📌 Current Project Status
+
+**Hackathon Prototype | Starter MVP**
+
+The repository contains a Streamlit starter application, sample datasets, skill gap calculations and rule based learning recommendations.
+
+Further development and testing are planned.
+
+---
+
+## ⭐ Our Vision
+
+**Build smarter teams. Discover hidden potential. Create future ready workforces.**
+
+SKILLFORGE AI — Transforming Skills into Opportunities.
