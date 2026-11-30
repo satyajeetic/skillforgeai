@@ -1,8 +1,22 @@
+<p align="center">
+
 # 🚀 SKILLFORGE AI
 
 ### From Workforce Skills to Future Ready Teams
 
 **Turning workforce intelligence into smarter project decisions.**
+
+<a href="https://satyajeetic-skillforgeai-app-xjly8w.streamlit.app">
+  <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_App-brightgreen?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/satyajeetic/skillforgeai">
+  <img src="https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge&logo=github" />
+</a>
+
+</p>
+
+# 🚀 SKILLFORGE AI
 
 SKILLFORGE AI is an intelligent workforce planning prototype designed to help organizations understand employee capabilities, identify skill gaps, evaluate project readiness and recommend focused learning opportunities.
 
